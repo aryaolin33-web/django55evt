@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{%load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>event</title>
+</head>
+<body>
+   {%block content%}
+   <h2 class="text-center">EVENTS</h2><br>
+<div class="container">
+   {% for a in event%}
+   <div class="card text-centre" style="width:18rem; display:inline-block; margin:20px;">
+       <img  src={{a.event_image.url}} class="card-img-top" alt="Card" height="200px" width="250px">
+      <div class="card-body">
+      <h2 class="card-title">{{a.event_name}}</h2>
+      <p class ="card-text">{{a.event_desc}}</p>
+      </div>
+  </div>
+{%endfor%}
+</div>
+{%endblock%}
+</body>
+</html>

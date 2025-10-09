@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{%load crispy_forms_tags %} 
+{%load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="{% static 'css/file.css' %}">   
+</head>
+<body>
+   
+  {% block content %}
+    <h1 class="text-center">BOOKING </h1>
+    <div class="container frm" style="margin-left:600px; width:40%;">
+     <form action="" method="POST">
+       {% csrf_token %}
+       {{ form |crispy }}<br>
+      <button type="submit" class="btn btn-primary">Submit</button>
+     </form>
+    </div>
+  {% endblock content %}
+   
+</body>
+</html>

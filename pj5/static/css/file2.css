@@ -1,0 +1,21 @@
+.img1{
+  margin-left:300px;
+  width:60px;
+}
+.img2{
+    margin-left: 30px;
+    width: 200px;
+}
+.navbar li a{
+  color:rgb(244, 23,200);
+  font-size: 20px;
+}
+.navbar {
+  color: #b168d3;
+}
+.img-bg{
+  background: url('/static/img/event3.jpg');
+  background-size: 100% auto;
+  height: 100px; 
+  width: 100px;
+}
