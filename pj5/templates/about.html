@@ -6,9 +6,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="{% static 'css/file3.css'%}"> 
+    <link rel="stylesheet" href="{% static 'css/file2.css'%}"> 
 </head>
+<style>
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
 
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+</style>
 
 <body>
     {% block content %}
@@ -24,91 +34,115 @@ making Kerala the perfect location for events.</p>
 as well as corporate and private parties. Discover 300+ event venues with stunning locations.
 Use the smart filters below to explore and book your dream event and wedding venues in Kerala by location and venue type now!</P>
 </div><br><br><br>
-<div class="row row-cols-1 row-cols-md-4 g-4">
-  <div class="col">
-    <div class="card">
-      <img src="..." class="card-img-top" alt="...">
-      <div class="card-body">
-        <h5 class="card-title">Card title</h5>
-        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
-      </div>
-    </div>
-  </div>
-  <div class="col">
-    <div class="card">
-      <img src="..." class="card-img-top" alt="...">
-      <div class="card-body">
-        <h5 class="card-title">Card title</h5>
-        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
-      </div>
-    </div>
-  </div>
-  <div class="col">
-    <div class="card">
-      <img src="..." class="card-img-top" alt="...">
-      <div class="card-body">
-        <h5 class="card-title">Card title</h5>
-        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content.</p>
-      </div>
-    </div>
-  </div>
-  <div class="col">
-    <div class="card">
-      <img src="..." class="card-img-top" alt="...">
-      <div class="card-body">
-        <h5 class="card-title">Card title</h5>
-        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
-      </div>
-    </div>
-  </div>
-</div>
 
-<div>
-<h3 class="text-center"> WHY CHOOSE MELODIA EVENT MANAGEMENT FOR YOUR KERALA WEDDING?</h3>
-<p class="text-center">Melodia is a leading event and wedding planner in Kerala, with offices in Calicut, Kochi, Thrissur, and Trivandrum</p>
-</div><br>
-<div class="container-fluid text-center">
-  <h2>SERVICES</h2>
-  <h4>What we offer</h4>
-  <br>
-  <div class="row">
-    <div class="col-sm-4">
-        <img src="{% static 'images/we.jpg' %}"style="width:50px;">
-      <span class="glyphicon glyphicon-off"></span>
-      <h4>wedding</h4>
-      <p >10+ Years of Experience in planning destination
-         weddings all over Kerala.
-        Melodia is a leading event and wedding planner in Kerala,
-        with offices in Kochi, 
-        Thrissur, Calicut, and Trivandrum.
-      </p>
+<!-- Responsive Cards Container -->
+<section class="container my-5">
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+    
+    <!-- Card 1 -->
+    <div class="col">
+      <div class="card h-100 shadow-sm">
+        <img src="{% static 'images/imgg1.jpg' %}" class="card-img-top img-fluid" alt="Beautiful Landscape">
+        <div class="card-body">
+          <h5 class="card-title">Beautiful Landscape</h5>
+          <p class="card-text">
+            Explore scenic views and tranquil environments that provide natural inspiration and peace.
+          </p>
+        </div>
+      </div>
     </div>
-    <div class="col-sm-4">
-        <img src="{% static 'images/birth.png' %}"style="width:60px;">
-      <span class="glyphicon glyphicon-heart"></span>
-      <h4>BIRTHDAY </h4>
-      <p>Birthday Parties Decoration service–Melodia Event Management Company 
-        offers birthday decoration services in Kerala. 
-        Our team specializes in creating stunning birthday stage decorations 
-        that will make your event memorable.
-        Contact us to
-        add the perfect touch to your celebration.</p>
-    </div>
-    <div class="col-sm-4">
-        <img src="{% static 'images/wef.png' %}" style="width:50px;">
-      <span class="glyphicon glyphicon-lock"></span>
-      <h4>VENU</h4>
-      <p>Expert Team for venue booking services, 
-        wedding décor, photography, 
-        catering, entertainment, and more.</p>
-    </div>
-  </div>
-  </div>
-</div>
 
-</body>
-</html>
+    <!-- Card 2 -->
+    <div class="col">
+      <div class="card h-100 shadow-sm">
+        <img src="{% static 'images/imgg2.jpg' %}" class="card-img-top img-fluid" alt="City Adventure">
+        <div class="card-body">
+          <h5 class="card-title">City Adventure</h5>
+          <p class="card-text">
+            Discover bustling urban life and explore cityscapes full of culture, history, and energy.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col">
+      <div class="card h-100 shadow-sm">
+        <img src="{% static 'images/imgg4.jpg' %}" class="card-img-top img-fluid" alt="Nature Escape">
+        <div class="card-body">
+          <h5 class="card-title">Nature Escape</h5>
+          <p class="card-text">
+            Reconnect with nature in serene and green environments away from the chaos of daily life.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="col">
+      <div class="card h-100 shadow-sm">
+        <img src="{% static 'images/immg3.jpg' %}" class="card-img-top img-fluid" alt="Mountain Hike">
+        <div class="card-body">
+          <h5 class="card-title">Mountain Hike</h5>
+          <p class="card-text">
+            Challenge yourself with a scenic hike that rewards you with breathtaking views.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- WHY CHOOSE US Section -->
+<section class="my-5">
+  <div class="container text-center">
+    <h3>WHY CHOOSE MELODIA EVENT MANAGEMENT FOR YOUR KERALA WEDDING?</h3>
+    <p>
+      Melodia is a leading event and wedding planner in Kerala, with offices in Calicut, Kochi, Thrissur, and Trivandrum.
+    </p>
+  </div>
+</section>
+
+<!-- SERVICES Section -->
+<section class="py-5 bg-light">
+  <div class="container text-center">
+    <h2 class="mb-3">SERVICES</h2>
+    <h4 class="mb-5">What we offer</h4>
+
+    <div class="row g-4">
+      <!-- Wedding Service -->
+      <div class="col-12 col-md-4">
+        <img src="{% static 'images/we.jpg' %}" class="img-fluid mb-3" style="max-width: 60px;" alt="Wedding Icon">
+        <h4>Wedding</h4>
+        <p>
+          10+ Years of Experience in planning destination weddings all over Kerala.<br>
+          Melodia is a leading event and wedding planner in Kerala with offices in Kochi, Thrissur, Calicut, and Trivandrum.
+        </p>
+      </div>
+
+      <!-- Birthday Service -->
+      <div class="col-12 col-md-4">
+        <img src="{% static 'images/birth.png' %}" class="img-fluid mb-3" style="max-width: 60px;" alt="Birthday Icon">
+        <h4>Birthday</h4>
+        <p>
+          Melodia offers birthday decoration services in Kerala. We specialize in stunning stage setups to make your event unforgettable.
+        </p>
+      </div>
+
+      <!-- Venue Service -->
+      <div class="col-12 col-md-4">
+        <img src="{% static 'images/wef.png' %}" class="img-fluid mb-3" style="max-width: 60px;" alt="Venue Icon">
+        <h4>Venue</h4>
+        <p>
+          Expert team for venue booking, décor, photography, catering, entertainment, and more — all tailored to your event’s needs.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
 {% endblock %}
-
 </body>
 </html>

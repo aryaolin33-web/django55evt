@@ -1,17 +1,145 @@
 {% extends "base.html" %}
-{%load static%}
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=\, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="{% static 'css/file2.css' %}"> 
-</head>
+{% load static %}
 
-<body id="bg" style="background-image: url('{% static "pj5/static/images/event1.jpg" %}');">
-    {%block content%}   
+{% block content %}
+<style>
+    body {
+        margin: 0;
+        font-family: 'Montserrat', sans-serif;
+        background-color: #f2f6f9;
+    }
 
-    {%endblock%}
-</body>
-</html>
+    .banner {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        padding: 40px 20px;
+        gap: 30px;
+    }
+
+    .content {
+        flex: 1 1 300px;
+        max-width: 500px;
+    }
+
+    .content h1 {
+        font-family: 'Playfair Display', serif;
+        font-size: 2.5em;
+        color: #2a4a59;
+        margin-bottom: 20px;
+    }
+
+    .content p {
+        font-size: 1em;
+        color: #333;
+        line-height: 1.6;
+        margin-bottom: 25px;
+    }
+
+    .btn {
+        background-color: #c7375f;
+        color: white;
+        padding: 12px 25px;
+        text-decoration: none;
+        font-weight: bold;
+        border-radius: 5px;
+        display: inline-block;
+        transition: background-color 0.3s ease;
+    }
+
+    .btn:hover {
+        background-color: #a82e4d;
+    }
+
+    .image {
+        flex: 1 1 400px;
+        max-width: 600px;
+    }
+
+    .image img {
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+    }
+    .services-section {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 60px 20px;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.service-item {
+    flex: 1 1 280px;
+    max-width: 320px;
+}
+
+.service-item img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease;
+}
+
+.service-item img:hover {
+    transform: scale(1.05);
+}
+
+.service-item h3 {
+    font-size: 1.1em;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+    color: #000;
+}
+
+.service-item p {
+    font-size: 0.95em;
+    color: #444;
+    line-height: 1.6;
+}
+
+</style>
+
+<section class="banner">
+    <div class="content">
+        <h1>Effortless Elegance</h1>
+        <p>
+            We create bespoke weddings and events that are inspired by our clients. 
+            We work collaboratively to ensure your event is cohesive and thoughtful. 
+            At Brilliant Event Planning, we believe that even the smallest details can have a huge impact.
+        </p>
+        <a href="#" class="btn">Wedding Portfolio</a>
+    </div>
+    <div class="image">
+        <img src="{% static 'images/wedding-flowers-budget-title-image.jpg '%}" alt="Wedding Table Setup">
+    </div>
+</section>
+
+<section class="services-section">
+    <div class="service-item">
+        <img src="{% static 'images/ven2.jpg' %}" alt="Weddings">
+        <h3>WEDDINGS</h3>
+        <p>With every last detail taken care of, we can ensure your big day is effortless and unforgettable.</p>
+    </div>
+
+    <div class="service-item">
+        <img src="{% static 'images/ven1.jpg' %}" alt="Social Gatherings">
+        <h3>SOCIAL GATHERINGS</h3>
+        <p>From a show stopping engagement celebration to an epic surprise birthday party, you dream it and we will make your vision a reality.</p>
+    </div>
+
+    <div class="service-item">
+        <img src="{% static 'images/venv4.jpg' %}" alt="Corporate Events">
+        <h3>CORPORATE EVENTS</h3>
+        <p>Wow your guests with a unique event that aligns with your company’s vision.</p>
+    </div>
+</section>
+
+
+{% endblock %}

@@ -11,69 +11,89 @@
 
 <body >
 <h1>Contact</h1>
-
 {% block content %}
+<!-- Hero Image -->
+<div class="mb-5">
+  <img src="{% static 'images/cnt1.jpg' %}" alt="Contact Banner" class="img-fluid w-100" style="height: 700px; object-fit: cover;">
+</div>
 
- <img src="{% static 'images/cnt1.jpg' %}" alt="lg"  class="img4" style="width:100%;height:700px; z-index: 2;">
- <h1> Contact Us</h1>
-<p>Need help planning your next event? Look no further than Melodia Event Management Kerala!</p>
-<p>We can provide everything you need to ensure your event is a success. </p>
+<!-- Contact Header -->
+<div class="container text-center mb-4">
+  <h1>Contact Us</h1>
+  <p>Need help planning your next event? Look no further than Melodia Event Management Kerala!</p>
+  <p>We provide everything you need to ensure your event is a success.</p>
 </div>
-</div>
-<form class="container p-2 bg-info" style="width:30%;">
-<div class="form-floating mb-2 mt-2">
-  <input type="text" class="form-control" id="name" placeholder="" name="name">
-  <label for="name">Enter your full name</label>
-</div>
-<div class="form-floating mt-3 mb-3">
-  <input type="text" class="form-control" id="phone" placeholder="Enter password" name="phn">
-  <label for="phone">Enter your phone number</label>
-</div>
-<div class="form-floating mb-3 mt-3">
-  <input type="text" class="form-control" id="email" placeholder="Enter email" name="email">
-  <label for="email">Email</label>
-</div>
-<div class="form-floating mt-3 mb-3">
-  <input type="text" class="form-control" id="pwd" placeholder="Enter password" name="pswd">
-  <label for="pwd">Password</label>
-</div>
-<div class="row g-3">
-<div class="form-floating col-md-6">
-    <input type="text" class="form-control" id="inputCity">
-    <label for="inputCity" class="form-label">City</label>
-  </div>
-  <div class="form-floating col-md-4">
-    <select id="inputState" class="form-select">
-      <option selected></option>
-      <option>ThiruvananthapuramKollam</option>
-      <option> Pathanamthitta</option>
-      <option>Alappuzha</option>
-      <option> Kottayam</option>
-      <option>Idukki</option>
-      <option>Ernakulam </option>
-      <option>Thrissur</option>
-      <option> Palakkad</option> 
-      <option>Malappuram</option>
-      <option> Kozhikode</option>
-      <option> Wayanad</option>
-      <option> Kannur</option>
-      <option> Kasaragod. </option>
-    </select>
-     <label for="inputState" class="form-label">State</label>
-  </div></div>
-<div class="form-floating mt-3 mb-3">
-<textarea class="form-control" rows="5" id="comment" name="text"></textarea>
-<label for="comment">Comments:</label>
-</div>
-<button type="submit" class="btn btn-warning " style="margin-left:250px;" >Submit</button>
-</form>
-</div>
-</div>
- </div>
-  </div>
+
+<!-- Contact Form -->
+<div class="container d-flex justify-content-center mb-5">
+  <form class="bg-info p-4 rounded shadow w-100" style="max-width: 600px;">
+    
+    <!-- Name -->
+    <div class="form-floating mb-3">
+      <input type="text" class="form-control" id="name" name="name" placeholder="Full Name">
+      <label for="name">Enter your full name</label>
+    </div>
+
+    <!-- Phone -->
+    <div class="form-floating mb-3">
+      <input type="text" class="form-control" id="phone" name="phn" placeholder="Phone Number">
+      <label for="phone">Enter your phone number</label>
+    </div>
+
+    <!-- Email -->
+    <div class="form-floating mb-3">
+      <input type="email" class="form-control" id="email" name="email" placeholder="Email">
+      <label for="email">Email</label>
+    </div>
+
+    <!-- Password -->
+    <div class="form-floating mb-3">
+      <input type="password" class="form-control" id="pwd" name="pswd" placeholder="Password">
+      <label for="pwd">Password</label>
+    </div>
+
+    <!-- City and State -->
+    <div class="row g-3 mb-3">
+      <div class="col-md-6 form-floating">
+        <input type="text" class="form-control" id="inputCity" placeholder="City">
+        <label for="inputCity">City</label>
+      </div>
+      <div class="col-md-6 form-floating">
+        <select id="inputState" class="form-select">
+          <option selected disabled>Choose...</option>
+          <option>Thiruvananthapuram</option>
+          <option>Kollam</option>
+          <option>Pathanamthitta</option>
+          <option>Alappuzha</option>
+          <option>Kottayam</option>
+          <option>Idukki</option>
+          <option>Ernakulam</option>
+          <option>Thrissur</option>
+          <option>Palakkad</option>
+          <option>Malappuram</option>
+          <option>Kozhikode</option>
+          <option>Wayanad</option>
+          <option>Kannur</option>
+          <option>Kasaragod</option>
+        </select>
+        <label for="inputState">District</label>
+      </div>
+    </div>
+
+    <!-- Comments -->
+    <div class="form-floating mb-4">
+      <textarea class="form-control" id="comment" name="text" placeholder="Leave a comment here" style="height: 120px;"></textarea>
+      <label for="comment">Comments</label>
+    </div>
+
+    <!-- Submit Button -->
+    <div class="text-end">
+      <button type="submit" class="btn btn-warning px-4">Submit</button>
+    </div>
+
+  </form>
 </div>
 {% endblock %}
-
 
 </body>
 </html>
